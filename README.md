@@ -32,7 +32,9 @@ file.
 * STEP 16: At the particular time call the finish procedure. 
 * STEP 17: Stop the program.
 
-#Create a simulator object 
+## CODE
+
+```
 set ns [new Simulator] 
 #Open the nam trace file 
 set nf [open out.nam w] 
@@ -75,3 +77,12 @@ $ns at 4.5 "$cbr0 stop"
 #Call the finish procedure after 5 seconds of simulation time 
 $ns at 5.0 "finish" 
 $ns run
+```
+
+## OUTPUT
+
+<img width="724" height="433" alt="image" src="https://github.com/user-attachments/assets/fc433b5a-736b-4ce1-9e52-5b8ef0d5548b" />
+
+## RESULT
+
+The simulation successfully demonstrates a bus topology setup and data transmission using NS2.
