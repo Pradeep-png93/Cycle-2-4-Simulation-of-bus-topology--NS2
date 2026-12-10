@@ -1,4 +1,6 @@
 # Cycle 2 --5 - Simulation of -bus-topology-Network -NS2
+## Name: Pradeep N
+## Date:10-12-2026
 # Bus Topology Simulation in NS2
 
 ## AIM
@@ -81,6 +83,7 @@ $ns run
 
 ## OUTPUT
 
+<img width="1335" height="790" alt="Screenshot 2026-12-09 184130" src="https://github.com/user-attachments/assets/9afca39e-f911-47dd-911b-5d667c459c14" />
 
 
 ## RESULT
